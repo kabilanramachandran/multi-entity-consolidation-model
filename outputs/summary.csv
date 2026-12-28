@@ -1,4 +1,4 @@
-account,gross_aed,eliminations_aed,consolidated_aed
+account,gross_aed,intercompany_eliminated_aed,group_consolidated_aed
 Borrowings,9366768.24,0.0,9366768.24
 Cash and bank,10258242.11,0.0,10258242.11
 Cost of sales,10474414.59,1966563.54,8507851.05

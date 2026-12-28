@@ -66,6 +66,7 @@ def analyse_multi_entity_consolidation_model():
         "Control to add live: intercompany receivable of one entity must equal payable of the counterparty before elimination; mismatches go to a suspense review.",
     ]
 
+    summary = summary.rename(columns={'eliminations_aed': 'intercompany_eliminated_aed', 'consolidated_aed': 'group_consolidated_aed'})
     return metrics, summary, notes
 
 
