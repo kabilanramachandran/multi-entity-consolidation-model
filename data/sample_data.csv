@@ -1,0 +1,51 @@
+entity,account,amount_aed,intercompany,currency
+UAE Head Office,Revenue,1360902.6,No,LKR
+UAE Head Office,Cost of sales,1966563.54,Yes,USD
+UAE Head Office,Operating expenses,2620072.48,No,AED
+UAE Head Office,Trade receivables,1030122.11,No,LKR
+UAE Head Office,Trade payables,531813.44,No,AED
+UAE Head Office,Intercompany receivable,1435030.76,Yes,AED
+UAE Head Office,Intercompany payable,2436546.11,Yes,USD
+UAE Head Office,Cash and bank,2409392.99,No,AED
+UAE Head Office,Borrowings,645462.03,No,AED
+UAE Head Office,Share capital,2354203.15,No,USD
+Dubai Branch,Revenue,375280.29,No,LKR
+Dubai Branch,Cost of sales,2453571.68,No,AED
+Dubai Branch,Operating expenses,2763295.5,No,LKR
+Dubai Branch,Trade receivables,2219026.71,No,AED
+Dubai Branch,Trade payables,1460172.67,No,AED
+Dubai Branch,Intercompany receivable,819638.56,Yes,AED
+Dubai Branch,Intercompany payable,545193.57,Yes,AED
+Dubai Branch,Cash and bank,1809962.84,No,AED
+Dubai Branch,Borrowings,1829491.86,No,AED
+Dubai Branch,Share capital,1129817.76,No,LKR
+Abu Dhabi Branch,Revenue,1160931.5,No,AED
+Abu Dhabi Branch,Cost of sales,2336663.2,No,AED
+Abu Dhabi Branch,Operating expenses,1455456.45,No,AED
+Abu Dhabi Branch,Trade receivables,889669.51,No,AED
+Abu Dhabi Branch,Trade payables,1037848.23,No,AED
+Abu Dhabi Branch,Intercompany receivable,1756118.3,Yes,LKR
+Abu Dhabi Branch,Intercompany payable,694953.36,Yes,AED
+Abu Dhabi Branch,Cash and bank,2762893.44,No,USD
+Abu Dhabi Branch,Borrowings,2964639.16,No,USD
+Abu Dhabi Branch,Share capital,2181625.9,No,LKR
+Sri Lanka Office,Revenue,2866335.25,No,AED
+Sri Lanka Office,Cost of sales,2045403.97,No,AED
+Sri Lanka Office,Operating expenses,1334564.05,No,AED
+Sri Lanka Office,Trade receivables,2605552.71,No,AED
+Sri Lanka Office,Trade payables,1195351.26,No,USD
+Sri Lanka Office,Intercompany receivable,1118356.08,Yes,USD
+Sri Lanka Office,Intercompany payable,1297020.39,Yes,LKR
+Sri Lanka Office,Cash and bank,2683029.49,No,USD
+Sri Lanka Office,Borrowings,2534255.71,No,USD
+Sri Lanka Office,Share capital,1887286.22,No,AED
+Free Zone Entity,Revenue,2538691.8,No,LKR
+Free Zone Entity,Cost of sales,1672212.2,No,LKR
+Free Zone Entity,Operating expenses,86888.54,No,AED
+Free Zone Entity,Trade receivables,727196.4,No,AED
+Free Zone Entity,Trade payables,1845854.26,No,AED
+Free Zone Entity,Intercompany receivable,1701857.43,Yes,USD
+Free Zone Entity,Intercompany payable,2082274.65,Yes,AED
+Free Zone Entity,Cash and bank,592963.35,No,AED
+Free Zone Entity,Borrowings,1392919.48,No,USD
+Free Zone Entity,Share capital,1483408.52,No,AED
